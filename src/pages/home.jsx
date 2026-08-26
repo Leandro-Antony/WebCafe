@@ -59,7 +59,7 @@ export function Home() {
                 <button onClick={() => navigate("/logsign", { state: { mode: "signup" } })} className={styles.button}>Cadastre-se</button>
             </div>
         
-            <button onClick={() => useNavigate("/")} className={styles.button}>Pedir um café</button>
+            <button onClick={() => navigate("/menu")} className={styles.button}>Pedir um café</button>
         </div>
         <Footer />
         </>
